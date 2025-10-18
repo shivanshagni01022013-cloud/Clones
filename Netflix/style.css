@@ -1,0 +1,445 @@
+@import url("https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: black;
+  color: white;
+}
+
+nav {
+  display: flex;
+  padding: 0 157px;
+  margin: 20px;
+  align-items: center;
+}
+
+.list {
+  display: flex;
+  list-style: none;
+  margin: 0 20px;
+}
+
+li {
+  display: flex;
+  padding: 20px;
+  padding: 0px;
+  margin: 5px 8px;
+}
+
+ul {
+  margin-left: 30px;
+  left: 649px;
+  position: relative;
+}
+
+#translate {
+  background: none;
+  color: white;
+  font-weight: 500;
+  border: 1px solid grey;
+  font-size: medium;
+  width: 120px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.symbol {
+  font-size: small;
+}
+
+#sign-in {
+  border: 1px solid rgb(255, 0, 0);
+  background-color: rgb(255, 0, 0);
+  width: 90px;
+  height: 35px;
+  border-radius: 5px;
+  color: white;
+  font-size: medium;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.bg {
+  background-image: url("assets/images/bg.jpg");
+  background-position: center center;
+  background-size: max(1200px, 100vw);
+  background-repeat: no-repeat;
+  height: 644px;
+  width: 100%;
+  position: absolute;
+  top: 0;
+
+  /* remove opacity */
+  opacity: 0.5;
+
+  /* add overlay */
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+
+  z-index: -1;
+  transition: opacity 1.2 ease-in-out;
+}
+
+.description {
+  text-align: center;
+  margin: 150px;
+}
+
+.big-desc {
+  font-weight: 900;
+  height: 160px;
+  font-size: 55px;
+}
+
+.medium-desc {
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 40px;
+}
+
+.small-desc {
+  margin-bottom: 40px;
+}
+
+input {
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 15px;
+  padding: 15px;
+  margin: 15px 0 0 -30px;
+  width: 350px;
+  font-weight: bold;
+  border-radius: 4px;
+  background-color: rgba(23, 23, 23, 0.7);
+  border: 1px solid rgba(246, 238, 238, 0.5);
+}
+
+.inputs button {
+  background: rgb(229, 9, 20);
+  border-radius: 4px;
+  color: white;
+  width: 200px;
+  padding: 10px;
+  border: 1px solid rgb(229, 9, 20);
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.inputs button:hover,
+.list #sign-up:hover {
+  border: 1px solid rgb(190, 4, 13);
+  background-color: rgb(190, 4, 13);
+}
+
+.h2-trend {
+  margin: -32px 100px;
+}
+
+.m1 {
+  margin: 0 150px;
+}
+
+.m2 {
+  margin: 0 -150px;
+}
+
+.m3 {
+  margin: 0 144px;
+}
+
+.m4 {
+  margin: 0 -138px;
+}
+
+.m5 {
+  display: flex;
+  margin: -210px 1059px;
+  z-index: 1;
+  background: 2px solid black;
+  background-color: #201f1f;
+  height: 150px;
+  width: 25px;
+  border-radius: 5px;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  color: #979292;
+}
+
+.m1:hover,
+.m2:hover,
+.m3:hover,
+.m4:hover {
+  cursor: pointer;
+}
+
+.m5:hover {
+  cursor: pointer;
+  background-color: rgb(83, 82, 82);
+}
+
+.non-hero {
+  display: flex;
+  flex-direction: column;
+}
+
+.reasons {
+  margin-left: 100px;
+  padding: 300px 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.Frequently-Asked {
+  margin-left: 100px;
+  margin-top: -230px;
+}
+
+.sec-faq {
+  margin-left: 100px;
+  display: flex;
+  width: 1110px;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.sec-faq button {
+  padding: 25px;
+  color: white;
+  cursor: pointer;
+  background-color: rgb(39, 38, 38);
+  font-size: 24px;
+  font-weight: 400;
+  display: flex;
+  justify-content: space-between;
+  transition: all 0.5s ease-out;
+}
+
+.plus {
+  font-weight: lighter;
+}
+
+.sec-faq button:hover {
+  background-color: #414141;
+}
+
+.text-email {
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.email-again {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.question-phonenumber {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.footer {
+  color: #928f8f;
+  margin-left: 100px;
+}
+
+.footer a {
+  text-decoration: underline;
+  color: #928f8f;
+}
+
+.footerlink-section {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 14px;
+  margin-right: 150px;
+}
+
+.footerlink-section a {
+  padding: 7px;
+}
+
+.more-links {
+  display: flex;
+  flex-direction: row;
+}
+
+.language {
+  margin-top: 50px;
+}
+
+.footer-span {
+  margin: 36px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.captcha a {
+  color: rgb(0, 191, 255);
+}
+
+.captcha{
+  font-size: 12px;
+  margin-bottom: 100px;
+}
+
+
+
+/* Tablet view (landscape tablets, small laptops) */
+@media screen and (max-width: 1024px) {
+  nav {
+    padding: 0 50px;
+  }
+
+  .description {
+    margin: 100px 20px;
+  }
+
+  .big-desc {
+    font-size: 40px;
+    height: auto;
+  }
+
+  .medium-desc {
+    font-size: 18px;
+  }
+
+  .inputs input {
+    width: 280px;
+    margin: 10px 0;
+  }
+
+  .inputs button {
+    width: 160px;
+  }
+
+  .reasons img {
+    width: 90%;
+    height: auto;
+  }
+
+  .sec-faq {
+    width: 90%;
+  }
+}
+
+/* Mobile view (portrait tablets & phones) */
+@media screen and (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+  }
+
+  ul {
+    margin-left: 0;
+    position: static;
+  }
+
+  .list {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .description {
+    margin: 80px 10px;
+  }
+
+  .big-desc {
+    font-size: 30px;
+    line-height: 1.3;
+  }
+
+  .medium-desc {
+    font-size: 16px;
+  }
+
+  .inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .inputs input,
+  .inputs button {
+    width: 90%;
+    margin: 5px 0;
+  }
+
+  .movie-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .movie-cards span {
+    margin: 0;
+  }
+
+  .m5 {
+    margin: 0;
+    position: relative;
+    top: auto;
+    right: auto;
+  }
+
+  .reasons {
+    margin-left: 0;
+    padding: 100px 0;
+    align-items: center;
+  }
+
+  .Frequently-Asked,
+  .sec-faq {
+    margin-left: 0;
+    width: 95%;
+  }
+}
+
+/* Small mobile view (phones under 480px) */
+@media screen and (max-width: 480px) {
+  .big-desc {
+    font-size: 24px;
+  }
+
+  .medium-desc {
+    font-size: 14px;
+  }
+
+  .inputs input {
+    font-size: 14px;
+    padding: 10px;
+    width: 100%;
+  }
+
+  .inputs button {
+    font-size: 14px;
+    width: 100%;
+  }
+
+  .sec-faq button {
+    font-size: 18px;
+    padding: 15px;
+  }
+
+  .text-email {
+    font-size: 14px;
+    text-align: center;
+    padding: 0 10px;
+  }
+}
